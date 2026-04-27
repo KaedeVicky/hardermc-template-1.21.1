@@ -1,0 +1,13 @@
+{
+  "itemGroup.hardermc": "Example Mod Tab",
+  "block.hardermc.example_block": "Example Block",
+  "item.hardermc.example_item": "Example Item",
+
+  "hardermc.configuration.title": "HarderMC Configs",
+  "hardermc.configuration.section.hardermc.common.toml": "HarderMC Configs",
+  "hardermc.configuration.section.hardermc.common.toml.title": "HarderMC Configs",
+  "hardermc.configuration.items": "Item List",
+  "hardermc.configuration.logDirtBlock": "Log Dirt Block",
+  "hardermc.configuration.magicNumberIntroduction": "Magic Number Text",
+  "hardermc.configuration.magicNumber": "Magic Number"
+}
